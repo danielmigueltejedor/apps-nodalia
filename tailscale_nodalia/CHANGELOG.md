@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.24.0 - 2026-12-12
+### Changed
+- Bump Tailscale: 1.106.4 → 1.106.5
+- Add-on version: 3.23.0 → 3.24.0
+- Update onboarding UI build version to 3.24.0
 ## 3.23.0 - 2026-12-05
 ### Changed
 - Bump Tailscale: 1.106.3 → 1.106.4
